@@ -1,0 +1,4 @@
+N=112 B=17 feasible=0 nodes=180870149 time=3.44s
+N=128 B=19 feasible=0 nodes=787285257 time=11.71s
+N=144 B=21 feasible=0 nodes=3254701083 time=52.06s
+N=160 B=23 feasible=0 nodes=12858917041 time=210.77s
