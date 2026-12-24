@@ -1,0 +1,100 @@
+81 13 search 3082618 0.11
+82 13 reuse 0 0.0
+83 13 reuse 0 0.0
+84 13 search 3082451 0.1
+85 13 reuse 0 0.0
+86 13 reuse 0 0.0
+87 14 NONE(lower bound proved) 9572074 0.15
+88 14 reuse 0 0.0
+89 14 search 1559451 0.1
+90 15 NONE(lower bound proved) 19946026 0.2
+91 15 search 3102167 0.15
+92 15 search 3797471 0.15
+93 15 search 3797472 0.15
+94 15 reuse 0 0.0
+95 15 reuse 0 0.0
+96 16 NONE(lower bound proved) 41929440 0.31
+97 16 reuse 0 0.0
+98 16 reuse 0 0.0
+99 16 reuse 0 0.0
+100 16 reuse 0 0.0
+101 16 search 8187475 0.26
+102 16 reuse 0 0.0
+103 16 reuse 0 0.0
+104 17 NONE(lower bound proved) 88199290 0.56
+105 17 reuse 0 0.0
+106 17 reuse 0 0.0
+107 17 reuse 0 0.0
+108 17 reuse 0 0.0
+109 17 search 16645014 0.51
+110 17 reuse 0 0.0
+111 17 reuse 0 0.0
+112 18 NONE(lower bound proved) 184920332 1.06
+113 18 reuse 0 0.0
+114 18 reuse 0 0.0
+115 18 reuse 0 0.0
+116 18 reuse 0 0.0
+117 18 search 31746281 0.86
+118 18 reuse 0 0.0
+119 18 reuse 0 0.0
+120 19 NONE(lower bound proved) 384591982 1.71
+121 19 reuse 0 0.0
+122 19 reuse 0 0.0
+123 19 reuse 0 0.0
+124 19 reuse 0 0.0
+125 19 search 71360022 1.41
+126 19 reuse 0 0.0
+127 19 reuse 0 0.0
+128 20 NONE(lower bound proved) 792677778 4.07
+129 20 reuse 0 0.0
+130 20 reuse 0 0.0
+131 20 reuse 0 0.0
+132 20 reuse 0 0.0
+133 20 search 135230989 2.26
+134 20 reuse 0 0.0
+135 20 reuse 0 0.0
+136 21 NONE(lower bound proved) 1616342868 7.59
+137 21 reuse 0 0.0
+138 21 reuse 0 0.0
+139 21 reuse 0 0.0
+140 21 reuse 0 0.0
+141 21 search 276002694 5.03
+142 21 reuse 0 0.0
+143 21 reuse 0 0.0
+144 22 NONE(lower bound proved) 3261454734 19.74
+145 22 reuse 0 0.0
+146 22 reuse 0 0.0
+147 22 reuse 0 0.0
+148 22 reuse 0 0.0
+149 22 search 545880897 8.94
+150 22 reuse 0 0.0
+151 22 reuse 0 0.0
+152 23 NONE(lower bound proved) 6510938658 36.06
+153 23 reuse 0 0.0
+154 23 reuse 0 0.0
+155 23 reuse 0 0.0
+156 23 reuse 0 0.0
+157 23 search 1126677564 23.26
+158 23 reuse 0 0.0
+159 23 reuse 0 0.0
+160 24 NONE(lower bound proved) 12867065716 75.91
+161 24 reuse 0 0.0
+162 24 reuse 0 0.0
+163 24 reuse 0 0.0
+164 24 reuse 0 0.0
+165 24 search 1913608157 41.88
+166 24 reuse 0 0.0
+167 24 reuse 0 0.0
+168 25 NONE(lower bound proved) 25178426680 154.39
+169 25 reuse 0 0.0
+170 25 reuse 0 0.0
+171 25 reuse 0 0.0
+172 25 reuse 0 0.0
+173 25 search 3585632724 94.38
+174 25 reuse 0 0.0
+175 25 reuse 0 0.0
+176 26 NONE(lower bound proved) 48811355294 383.69
+177 26 reuse 0 0.0
+178 26 reuse 0 0.0
+179 26 reuse 0 0.0
+180 26 reuse 0 0.0

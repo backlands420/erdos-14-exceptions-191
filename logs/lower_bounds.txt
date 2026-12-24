@@ -1,0 +1,16 @@
+N=87 T=14 NONE nodes=7887187
+N=90 T=15 NONE nodes=17732149
+N=96 T=16 NONE nodes=39135933
+N=104 T=17 NONE nodes=84787555
+N=112 T=18 NONE nodes=180870149
+N=120 T=19 NONE nodes=379876549
+N=128 T=20 NONE nodes=787285257
+N=120 T=19 NONE nodes=384591982 (4 processes, 1.71 s)
+N=128 T=20 NONE nodes=792677778 (4 processes, 4.07 s)
+N=136 T=21 NONE nodes=1616342868 (4 processes, 7.59 s)
+N=144 T=22 NONE nodes=3261454734 (4 processes, 19.74 s)
+N=152 T=23 NONE nodes=6510938658 (4 processes, 36.06 s)
+N=160 T=24 NONE nodes=12867065716 (4 processes, 75.91 s)
+N=168 T=25 NONE nodes=25178426680 (4 processes, 154.39 s)
+N=176 T=26 NONE nodes=48811355294 (4 processes, 383.69 s)
+N=184 T=27 NONE nodes=93783015540 (4 processes, 563.13 s)
